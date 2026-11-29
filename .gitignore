@@ -66,3 +66,49 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# Visual Studio / compilacion
+.vs/
+Release/
+Debug/
+x64/
+x86/
+xinput1_3/Debug/
+xinput1_3/Release/
+xinput1_3/x64/
+*.obj
+*.pdb
+*.ilk
+*.tlog
+*.log
+*.user
+*.suo
+*.db
+*.opendb
+*.pch
+*.iobj
+*.ipdb
+*.exp
+*.lib
+*.recipe
+ipch/
+
+# Binarios (van en la release, no en el repo)
+*.dll
+*.exe
+*.zip
+dist/
+
+# Assets derivados del juego (solo en la release)
+*.pk3
+*.ftx
+*.tik
+
+# Respaldos manuales (git ya guarda el historial)
+*_respaldo.txt
+
+# Archivos locales del mod y del lanzador
+alice-coop.ini
+alice-coop_*.log
+launcher.cfg
+coop-ip.txt
