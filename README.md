@@ -44,7 +44,7 @@ This is an early release — please report bugs in the Bugs tab and include the 
 How it works / Antivirus note
 The mod is a proxy DLL (xinput1_3.dll) that the game loads at startup. It forwards the real XInput functions to Windows and patches the game in memory (alice.exe and fgamex86.dll) to make co-op work. It does not modify any game files on disk, does not download anything and only connects to the other player through the game's own network code. Some antivirus programs flag proxy DLLs as suspicious; this is a false positive. The full source code is public so anyone can check and build it.
 
-[b]SHA-256 (xinput1_3.dll v0.38):[/b] 4732D6FF84E7FA4B554FF907C88B56658D2C57DAF8B66C806074E82F905F84F2
+ (xinput1_3.dll) 4732D6FF84E7FA4B554FF907C88B56658D2C57DAF8B66C806074E82F905F84F2
 
 Credits]
 
